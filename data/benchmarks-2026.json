@@ -1,0 +1,24 @@
+{
+  "study": "2026 Meta Threads Engagement Rate & Views Benchmarks",
+  "source": "https://www.threadsdashboard.com/threads-benchmarks",
+  "publisher": "Threads Dashboard (https://www.threadsdashboard.com)",
+  "updated": "2026-12-23",
+  "license": "CC-BY-4.0",
+  "views_distribution": {
+    "accounts": 130,
+    "posts": 10072,
+    "median_views_p50": 230,
+    "top_10_percent_views_p90": 5344,
+    "top_10_percent_share_of_total_views_pct": 90.6
+  },
+  "engagement_rate_per_post_by_follower_tier": {
+    "accounts": 64,
+    "posts": 5532,
+    "formula": "(likes + replies + reposts + quotes) / followers * 100",
+    "tiers": [
+      { "follower_min": 100, "follower_max": 999, "accounts": 37, "p25_pct": 0.79, "median_p50_pct": 2.53, "p75_pct": 4.95 },
+      { "follower_min": 1000, "follower_max": 9999, "accounts": 19, "p25_pct": 0.19, "median_p50_pct": 0.31, "p75_pct": 1.85 },
+      { "follower_min": 10000, "follower_max": 99999, "accounts": 8, "p25_pct": 0.02, "median_p50_pct": 0.12, "p75_pct": 0.64 }
+    ]
+  }
+}
